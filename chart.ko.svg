@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-label="업비트 상장 공지 후 가격은 얼마나 빨리 오르나" font-family="system-ui, -apple-system, Segoe UI, Roboto, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
-<title>업비트 상장 공지 후 가격은 얼마나 빨리 오르나</title><desc>0.1초: 10.0% (코인 56개); 1초: 11.4% (코인 67개); 10초: 17.6% (코인 67개); 1분: 19.8% (코인 84개)</desc>
+<title>업비트 상장 공지 후 가격은 얼마나 빨리 오르나</title><desc>0.1초: 10.0% (코인 57개); 1초: 11.4% (코인 67개); 10초: 17.6% (코인 67개); 1분: 19.8% (코인 84개)</desc>
 <rect width="1200" height="620" rx="20" fill="#04130d"/>
 <text x="70" y="66" fill="#eef7f2" font-size="34" font-weight="650">업비트 상장 공지 후 가격은 얼마나 빨리 오르나</text><text x="70" y="104" fill="#a9c2b7" font-size="21">공지 직전 가격 대비 중앙값, 원화 마켓에 상장된 코인, 2025-12-29 ~ 2026-12-29</text>
 <line x1="120" x2="1140" y1="480.0" y2="480.0" stroke="#1b3a2e" stroke-width="2"/><text x="106" y="487.0" fill="#8fa99d" font-size="19" text-anchor="end">0%</text>
@@ -10,7 +10,7 @@
 <polyline fill="none" stroke="#3bd69c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" points="140.0,480.0 380.0,325.0 620.0,303.3 860.0,207.2 1100.0,173.1"/>
 <circle cx="140.0" cy="480.0" r="6" fill="#8fa99d" stroke="#04130d" stroke-width="3"/><text x="140.0" y="522" fill="#eef7f2" font-size="21" text-anchor="middle">공지</text>
 <circle cx="380.0" cy="325.0" r="8" fill="#3bd69c" stroke="#04130d" stroke-width="3"/><text x="380.0" y="305.0" fill="#eef7f2" font-size="25" font-weight="650" text-anchor="middle">10.0%</text>
-<text x="380.0" y="522" fill="#eef7f2" font-size="21" text-anchor="middle">0.1초</text><text x="380.0" y="550" fill="#8fa99d" font-size="17" text-anchor="middle">코인 56개</text>
+<text x="380.0" y="522" fill="#eef7f2" font-size="21" text-anchor="middle">0.1초</text><text x="380.0" y="550" fill="#8fa99d" font-size="17" text-anchor="middle">코인 57개</text>
 <circle cx="620.0" cy="303.3" r="8" fill="#3bd69c" stroke="#04130d" stroke-width="3"/><text x="620.0" y="283.3" fill="#eef7f2" font-size="25" font-weight="650" text-anchor="middle">11.4%</text>
 <text x="620.0" y="522" fill="#eef7f2" font-size="21" text-anchor="middle">1초</text><text x="620.0" y="550" fill="#8fa99d" font-size="17" text-anchor="middle">코인 67개</text>
 <circle cx="860.0" cy="207.2" r="8" fill="#3bd69c" stroke="#04130d" stroke-width="3"/><text x="860.0" y="187.2" fill="#eef7f2" font-size="25" font-weight="650" text-anchor="middle">17.6%</text>

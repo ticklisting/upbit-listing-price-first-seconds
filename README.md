@@ -3,7 +3,7 @@
 [한국어](README.ko.md)
 
 <!-- answer -->
-- **How fast: 10.0% after a tenth of a second, 11.4% after 1 second, 17.6% after 10 seconds, 19.8% after 1 minute.** That is how much more the typical coin (median) costs than just before the notice, if it gets a Korean won market on Upbit, 2025-12-29 to 2026-12-29, on 56, 67, 67 and 84 coins.
+- **How fast: 10.0% after a tenth of a second, 11.4% after 1 second, 17.6% after 10 seconds, 19.8% after 1 minute.** That is how much more the typical coin (median) costs than just before the notice, if it gets a Korean won market on Upbit, 2025-12-29 to 2026-12-29, on 57, 67, 67 and 84 coins.
 - **Bought 10 seconds after the notice, the typical coin was worth 1.8% more an hour later:** 83 of 150 coins stood higher than the price paid, 62 lower.
 - **Bought 1 minute after it, nothing was left:** 72 of 150 higher, 72 lower.
 <!-- /answer -->
@@ -17,7 +17,7 @@ Other lists read the peak off a minute candle. This one says where the price sto
 <!-- numbers -->
 | After our detector saw the notice | The typical coin, against the last price before it | Coins measured |
 |---|---|---|
-| 0.1 second | +10.0% | 56 |
+| 0.1 second | +10.0% | 57 |
 | 1 second | +11.4% | 67 |
 | 10 seconds | +17.6% | 67 |
 | 1 minute | +19.8% | 84 |

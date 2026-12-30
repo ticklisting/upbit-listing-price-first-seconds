@@ -1,7 +1,7 @@
 post_id,coin,won_market,announced_at,change_100ms_pct,change_1s_pct,change_10s_pct,change_1m_pct,change_5m_pct,change_1h_pct,highest_1h_pct,page_url
-upbit-listing-spot-icnt-2026-12-29,ICNT,yes,2026-12-29T04:52:50.033Z,15,15,22.1,36.6,20.5,10.7,38.5,https://ticklisting.com/listings/upbit-listing-spot-icnt-2026-12-29/
-upbit-listing-spot-frax-magma-2026-12-29,MAGMA,no,2026-12-29T04:52:48.387Z,6.7,8,6.3,2,0,2.6,8.6,https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/
-upbit-listing-spot-frax-magma-2026-12-29,FRAX,no,2026-12-29T04:52:48.387Z,4.9,5.7,3.1,5.6,-0.6,-5.4,5.9,https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/
+upbit-listing-spot-icnt-2026-12-29,ICNT,yes,2026-12-29T04:52:50.033Z,15,15,22.1,36.6,20.5,10.9,38.5,https://ticklisting.com/listings/upbit-listing-spot-icnt-2026-12-29/
+upbit-listing-spot-frax-magma-2026-12-29,MAGMA,no,2026-12-29T04:52:48.387Z,6.7,8,6.3,2,0,2.1,8.6,https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/
+upbit-listing-spot-frax-magma-2026-12-29,FRAX,no,2026-12-29T04:52:48.387Z,4.9,5.7,3.1,5.6,-0.6,-10.8,5.9,https://ticklisting.com/listings/upbit-listing-spot-frax-magma-2026-12-29/
 upbit-listing-spot-dia-dna-gen-2026-12-23,DIA,yes,2026-12-23T06:50:01.101Z,15,15.1,49.2,71.5,98.8,120.6,144.6,https://ticklisting.com/listings/upbit-listing-spot-dia-dna-gen-2026-12-23/
 upbit-listing-spot-dia-dna-gen-2026-12-23,DNA,no,2026-12-23T06:50:01.101Z,,,,6.5,11.8,5.3,23,https://ticklisting.com/listings/upbit-listing-spot-dia-dna-gen-2026-12-23/
 upbit-listing-spot-dia-dna-gen-2026-12-23,GEN,no,2026-12-23T06:50:01.101Z,,,,4.5,-0.2,-3.8,11.4,https://ticklisting.com/listings/upbit-listing-spot-dia-dna-gen-2026-12-23/
@@ -18,7 +18,7 @@ upbit-listing-spot-sapien-2026-12-07,SAPIEN,no,2026-12-07T07:30:03.243Z,14.8,15,
 upbit-listing-spot-strk-2026-12-07,STRK,yes,2026-12-07T07:10:15.054Z,9.3,11.5,11,9.3,13.7,3.8,16.4,https://ticklisting.com/listings/upbit-listing-spot-strk-2026-12-07/
 upbit-listing-spot-fdusd-ousd-stable-2026-12-04,STABLE,yes,2026-12-04T04:22:55.377Z,8.8,10.5,11,24,20.9,49.4,51.5,https://ticklisting.com/listings/upbit-listing-spot-fdusd-ousd-stable-2026-12-04/
 upbit-listing-spot-fdusd-ousd-stable-2026-12-04,FDUSD,no,2026-12-04T04:22:55.377Z,,,,0,0,0,0,https://ticklisting.com/listings/upbit-listing-spot-fdusd-ousd-stable-2026-12-04/
-upbit-listing-spot-meme2-2026-12-02,MEME2,yes,2026-12-02T10:12:07.799Z,,31.9,44.8,69.1,99.7,247.6,281.9,https://ticklisting.com/listings/upbit-listing-spot-meme2-2026-12-02/
+upbit-listing-spot-meme2-2026-12-02,MEME2,yes,2026-12-02T10:12:07.799Z,26.4,31.9,44.8,69.1,99.7,247.6,281.9,https://ticklisting.com/listings/upbit-listing-spot-meme2-2026-12-02/
 upbit-listing-spot-ritual-sushi-sxt-trb-2026-12-02,RITUAL,yes,2026-12-02T04:33:43.757Z,1.4,2.8,21.2,70.9,135.2,303.8,322.2,https://ticklisting.com/listings/upbit-listing-spot-ritual-sushi-sxt-trb-2026-12-02/
 upbit-listing-spot-ritual-sushi-sxt-trb-2026-12-02,SXT,no,2026-12-02T04:33:43.757Z,13,7.9,4.7,-2.2,-2.6,0.7,14.7,https://ticklisting.com/listings/upbit-listing-spot-ritual-sushi-sxt-trb-2026-12-02/
 upbit-listing-spot-ritual-sushi-sxt-trb-2026-12-02,SUSHI,no,2026-12-02T04:33:43.757Z,8.8,7.6,7.6,-0.4,-1.1,1.8,9.9,https://ticklisting.com/listings/upbit-listing-spot-ritual-sushi-sxt-trb-2026-12-02/
