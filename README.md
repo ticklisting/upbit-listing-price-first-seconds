@@ -10,7 +10,7 @@
 
 ![The typical price from the notice to one minute after it](chart.svg)
 
-Other lists read the peak off a minute candle. This one says where the price stood at a fixed moment, from a tenth of a second after our detector saw the notice; Upbit's own time stamp is about a second older. Renewed every day.
+Other lists read the peak off a minute candle. This one says where the price stood at a fixed moment, from a tenth of a second after our detector saw the notice. In 2026 it typically saw a listing 13 milliseconds before the coin's price first jumped (45 coins); the clock starts there, not at the time Upbit writes on the notice. Renewed every day.
 
 ## The price after each moment
 
