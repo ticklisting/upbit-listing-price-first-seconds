@@ -3,7 +3,7 @@
 [한국어](README.ko.md)
 
 <!-- answer -->
-- **How fast: 10.0% after a tenth of a second, 11.4% after 1 second, 17.6% after 10 seconds, 19.8% after 1 minute.** That is how much more the typical coin (median) costs than just before the notice, if it gets a Korean won market on Upbit, 2025-12-29 to 2026-12-29, on 57, 67, 67 and 84 coins.
+- **How fast: 10.0% after a tenth of a second, 11.4% after 1 second, 17.6% after 10 seconds, 19.8% after 1 minute.** That is how much more the typical coin (median) costs than just before the notice, if it gets a Korean won market on Upbit, 2025-12-31 to 2026-12-31, on 57, 67, 67 and 84 coins.
 - **Bought 10 seconds after the notice, the typical coin was worth 1.8% more an hour later:** 83 of 150 coins stood higher than the price paid, 62 lower.
 - **Bought 1 minute after it, nothing was left:** 72 of 150 higher, 72 lower.
 <!-- /answer -->
@@ -22,9 +22,9 @@ Other lists read the peak off a minute candle. This one says where the price sto
 | 10 seconds | +17.6% | 67 |
 | 1 minute | +19.8% | 84 |
 
-Coins that first traded with the notice (12) are not in it: there was no price before to compare with, and most of them stood below their first price an hour later.
+Coins that first traded with the notice (13) are not in it: there was no price before to compare with, and most of them stood below their first price an hour later.
 
-Coins that got only Bitcoin or USDT markets (47) moved much less: about 3% after a minute.
+Coins that got only Bitcoin or USDT markets (49) moved much less: about 3% after a minute.
 <!-- /numbers -->
 
 Many coins stand at 10% or 15% after a tenth of a second because they trade as Binance futures, where an order may not go further than that from a reference price. The first buyers reach the limit within milliseconds.
@@ -52,6 +52,8 @@ Coins that got a Korean won market of their own, 2025-01-21 to 2026-12-29:
 <!-- listings -->
 | Coin | Announced (UTC) | In Seoul | Won market | 0.1 second | 1 second | 10 seconds | 1 minute |
 |---|---|---|---|---|---|---|---|
+| POPCAT | 2026-12-31 04:27:48.816 | 13:27:48 | no | +15.0% | +16.0% | +6.5% | +8.4% |
+| TURBO | 2026-12-31 04:27:48.816 | 13:27:48 | no | +12.7% | +13.5% | +9.5% | +3.4% |
 | ICNT | 2026-12-29 04:52:50.033 | 13:52:50 | yes | +15.0% | +15.0% | +22.1% | +36.6% |
 | MAGMA | 2026-12-29 04:52:48.387 | 13:52:48 | no | +6.7% | +8.0% | +6.3% | +2.0% |
 | FRAX | 2026-12-29 04:52:48.387 | 13:52:48 | no | +4.9% | +5.7% | +3.1% | +5.6% |
@@ -65,8 +67,6 @@ Coins that got a Korean won market of their own, 2025-01-21 to 2026-12-29:
 | ZEST | 2026-12-15 02:23:23.048 | 11:23:23 | no | +9.0% | +11.2% | +11.8% | +8.1% |
 | BNB | 2026-12-15 02:23:23.048 | 11:23:23 | yes | +0.3% | +0.3% | +0.4% | +0.2% |
 | IOTX | 2026-12-09 11:40:01.458 | 20:40:01 | yes | +10.0% | +10.3% | +39.9% | +63.1% |
-| JOE | 2026-12-09 07:55:13.369 | 16:55:13 | no | +13.6% | +12.6% | +11.4% | +8.2% |
-| VERONA | 2026-12-09 07:55:13.369 | 16:55:13 | no | not known | not known | not known | +11.5% |
 <!-- /listings -->
 
 "No rise" means the price was not above the last one before the notice. "Not known" means that nobody recorded single trades at that moment. All the others are in the file below.
